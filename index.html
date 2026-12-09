@@ -495,7 +495,7 @@ footer b{color:var(--bg)}
   const $ = id => document.getElementById(id);
   const f = $("f"), dn = $("dn"), er = $("er"), sm = $("sm");
   const GF = "https://docs.google.com/forms/d/e/1FAIpQLSeMd6_oNr_zON4xffp8VEMOHgRq6mW72yeI2PhQfYjvHlt64g/formResponse";
-  const AGREE = "동의합니다 (스터디 안내를 위해 이름·연락처·이메일을 수집하고, 과정 종료 1년 뒤 파기)";
+  const AGREE = "동의합니다 (상담·과정 안내를 위해 신청서 항목을 수집하고, 상담 또는 과정 종료 1년 뒤 파기)";
   const btn = f.querySelector('button[type=submit]');
   f.addEventListener("submit", async e => {
     e.preventDefault();
